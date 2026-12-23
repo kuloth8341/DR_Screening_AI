@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+
+# Data & Uploads (privacy & size)
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
+dataset/train/*
+!dataset/train/.gitkeep
+dataset/validation/*
+!dataset/validation/.gitkeep
+dataset/test/*
+!dataset/test/.gitkeep
+
+# Database & Checkpoints
+*.db
+*.sqlite
+*.sqlite3
+*.pth
+*.pt
+*.ckpt
+
+# Logs & Cache
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+Thumbs.db
